@@ -1,0 +1,43 @@
+.box {
+  width: 600px;
+  height: 400px;
+  margin: 2rem auto;
+  padding: 2rem;
+  border: 3px solid #494949;
+  text-align: center;
+  background: #cdcdcd; 
+}
+
+.box h2 {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 1.6rem;
+  font-weight: 600;
+  padding-top: 23px;
+  line-height: 1.8rem;
+}
+
+.counter {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 2.3rem;
+  margin: 2.2rem 0;
+  border: 3px solid rgb(80, 73, 73);
+  background: rgb(248, 234, 234);
+}
+
+.btns {
+  display: flex;
+  justify-content: space-around;
+}
+
+button{
+  padding: .5rem 2rem;
+  border: 3px solid #333;
+  background: rgb(182, 166, 166);
+  cursor: pointer;
+}
+
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}

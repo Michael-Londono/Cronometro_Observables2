@@ -1,0 +1,9 @@
+<div class="box" title="cronómetro">
+  <h2>Cronómetro
+    </h2>
+  <div class="counter">{{ counter }}</div>
+  <div class="btns">
+    <button (click)="start()" [disabled]="running">Inicio</button>
+    <button (click)="restart()">Reinicio</button>
+  </div>
+</div>
